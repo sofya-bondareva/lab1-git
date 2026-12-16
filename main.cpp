@@ -19,7 +19,7 @@ double equilateralPerimeter(double a) {
 double equilateralHeight(double a) {
     return sqrt(3.0) / 2.0 * a;
 }
-
+// Правка со второго компьютера
 int main() {
     int choice;
     double a;
